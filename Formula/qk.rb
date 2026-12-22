@@ -1,8 +1,8 @@
 class Qk < Formula
   desc "Powerful command-line tool built with ZX and Commander.js"
   homepage "https://github.com/choufeng/qk"
-  url "https://github.com/choufeng/qk/archive/refs/tags/v2.9.1.tar.gz"
-  sha256 "054d48ab62641547dcd5aba806604d823dcbe0808956b67f1717f236250fe85b"
+  url "https://github.com/choufeng/qk/archive/refs/tags/v2.10.0.tar.gz"
+  sha256 "b314e4e8cddbcde2cd63666625d8ad2de202d97dff252a40fca9c6204676e76a"
   license "MIT"
 
   def install
